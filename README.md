@@ -13,61 +13,53 @@ name: rithika priyadharshini
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE
+STEP 1: Create a New Sketch
+- Open Autodesk Fusion 360.
+- Navigate to Sketch and select Create Sketch.
+STEP 2: Choose the Sketch Plane
+- Select the Front (XZ) Plane to begin creating the base sketch.
+STEP 3: Draw a Centre Rectangle
+1. Go to Sketch → Rectangle → Centre Rectangle.
+2. Move the cursor to the origin point of the sketch.
+3. Click to mark the centre of the rectangle.
+4. Press the Tab key and enter the dimensions:
+   - Width: 100 mm
+   - Height: 60 mm
+5. Click to complete the rectangle.
+6. Select Finish Sketch.
+STEP 4: Extrude the Rectangle
+1. Open the Extrude command.
+2. Select the rectangular sketch profile.
+3. Enter an extrusion distance of 30 mm.
+4. Press Enter to confirm the operation.
+STEP 5: Create Another Sketch
+- Select Sketch → Create Sketch to start a new sketch.
+STEP 6: Select the Front Face
+- Choose the front-facing surface of the rectangular solid as the sketch plane.
+STEP 7: Draw a Centre Circle
+1. Navigate to Sketch → Circle → Centre Diameter Circle.
+2. Position the cursor at the required centre point.
+3. Click to define the circle's centre.
+4. Enter the diameter as 100 mm.
+5. Click to complete the circle.
+6. Select Finish Sketch.
+STEP 8: Extrude the Circle
+1. Choose the Extrude tool.
+2. Select the circular sketch profile.
+3. Set the extrusion distance to 20 mm.
+4. Press Enter to apply the extrusion.
+STEP 9: Start a New Sketch
+- Select Sketch → Create Sketch to create the next design feature.
+STEP 10: Choose the Top Surface
+- Select the top face of the rectangular block as the sketch plane.
+STEP 11: Draw the Required Lines
+1. Select the Line tool from the Sketch toolbar.
+2. Draw the required lines according to the given reference diagram.
+3. Ensure that the lines match the required design.
+4. Click Finish Sketch.
+5. Select the newly created sketch profile and use the Extrude command.
+6. Enter the required extrusion dimension to complete the feature.
 
- ### STEP-1:  Start the sketch command
-
-   Select Sketch > Create Sketch.
-
- ### STEP-2:  Select the Sketch Plane
-
-   Select the Front (XZ) Plane
-
-### STEP-3: Create a Rectangle 
-
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
-   
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
